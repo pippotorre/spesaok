@@ -1,0 +1,378 @@
+[
+ {
+  "identifier": "EUS-EIT-202628IT",
+  "brand": "EUS-EIT",
+  "storeBrandAlias": "eurospin-italia",
+  "code": "202628IT",
+  "alias": "p28-2026-sapori-in-festa",
+  "description": "SAPORI IN FESTA",
+  "priority": 10,
+  "hidden": false,
+  "startDate": "20261126000000",
+  "endDate": "20261209000000",
+  "startTime": null,
+  "endTime": null,
+  "daysOfWeek": [],
+  "properties": [
+   {
+    "type": "FILE",
+    "code": "PREVIEW",
+    "label": "Anteprima",
+    "values": [
+     {
+      "uniqueId": "35030835-4be4-42e9-be84-3fce70be4ffd",
+      "name": "01-202628it-eit-00.jpg",
+      "extension": "jpg",
+      "image": true,
+      "mimeType": "image/jpeg",
+      "size": 351919,
+      "displaySize": "343 KB",
+      "width": 1364,
+      "height": 1600,
+      "pages": null,
+      "creationDate": "20261111030406",
+      "creationUser": "RuleExecutor",
+      "lastModifiedDate": null,
+      "lastModifiedUser": null,
+      "basename": "01-202628it-eit-00"
+     }
+    ]
+   },
+   {
+    "type": "FILE",
+    "code": "COVER",
+    "label": "DF - Preview dettaglio promozione desktop",
+    "values": [
+     {
+      "uniqueId": "a78e60ce-614e-4161-907e-a471c2bb5c16",
+      "name": "promo-sapori-in-festa-header-desktop-2000x480-v01 copia.webp",
+      "extension": "webp",
+      "image": true,
+      "mimeType": "image/webp",
+      "size": 80644,
+      "displaySize": "78 KB",
+      "width": null,
+      "height": null,
+      "pages": null,
+      "creationDate": "20261119124922",
+      "creationUser": "Priscilla Bertoldi",
+      "lastModifiedDate": null,
+      "lastModifiedUser": null,
+      "basename": "promo-sapori-in-festa-header-desktop-2000x480-v01 copia"
+     }
+    ]
+   },
+   {
+    "type": "FILE",
+    "code": "COVER_MOBILE",
+    "label": "DF - Preview dettaglio promozione mobile",
+    "values": [
+     {
+      "uniqueId": "9f782fc8-0b04-47b7-9982-ec3b181ca002",
+      "name": "promo-sapori-in-festa-header-mobile-1440x760-v01 copia.webp",
+      "extension": "webp",
+      "image": true,
+      "mimeType": "image/webp",
+      "size": 72104,
+      "displaySize": "70 KB",
+      "width": null,
+      "height": null,
+      "pages": null,
+      "creationDate": "20261119124922",
+      "creationUser": "Priscilla Bertoldi",
+      "lastModifiedDate": null,
+      "lastModifiedUser": null,
+      "basename": "promo-sapori-in-festa-header-mobile-1440x760-v01 copia"
+     }
+    ]
+   },
+   {
+    "type": "FILE",
+    "code": "PDF",
+    "label": "PDF",
+    "values": []
+   },
+   {
+    "type": "STRING",
+    "code": "URL",
+    "label": "URL",
+    "values": [
+     "https://www.eurospin.it/volantino/promotion?code=202628IT"
+    ]
+   },
+   {
+    "type": "STRING",
+    "code": "PROMOTION_CODE",
+    "label": "Codice Promozione Uploader",
+    "values": [
+     "202628IT"
+    ]
+   },
+   {
+    "type": "BOOLEAN",
+    "code": "FILTER-PRODUCTS-BY-VALIDITY",
+    "label": "Filtra prodotti per validità",
+    "values": [
+     false
+    ]
+   },
+   {
+    "type": "BOOLEAN",
+    "code": "HIDE_VALIDITY_PERIOD_PROMO",
+    "label": "Nascondi periodo di validità per promozioni",
+    "values": [
+     false
+    ]
+   },
+   {
+    "type": "BOOLEAN",
+    "code": "HIDE_VALIDITY_PERIOD_PRODUCT",
+    "label": "Nascondi periodo di validità per prodotti",
+    "values": [
+     false
+    ]
+   },
+   {
+    "type": "LIST",
+    "code": "PROMOTION_VIEW_MODE",
+    "label": "DF - Modalità visualizzazione promozione",
+    "values": [
+     {
+      "key": "PRODUCTS_LIST",
+      "label": "Lista prodotti"
+     }
+    ]
+   },
+   {
+    "type": "STRING",
+    "code": "SEO_META_DESCRIPTION",
+    "label": "DF - SEO Description",
+    "values": [
+     "Sfoglia il volantino Eurospin ${store_name} e scopri le offerte valide dal ${promo_start|short_pattern}  al ${promo_end|short_pattern}."
+    ]
+   },
+   {
+    "type": "STRING",
+    "code": "SEO_H1",
+    "label": "DF - Seo H1",
+    "values": [
+     "Volantino Eurospin ${store_name} - ${promo_description}"
+    ]
+   },
+   {
+    "type": "STRING",
+    "code": "SEO_H2",
+    "label": "DF - Seo H2",
+    "values": [
+     "Offerte valide dal ${promo_start|short_pattern}  al ${promo_end|short_pattern}"
+    ]
+   },
+   {
+    "type": "STRING",
+    "code": "SEO_META_ROBOTS",
+    "label": "DF - SEO Robots",
+    "values": [
+     "index",
+     "follow"
+    ]
+   },
+   {
+    "type": "STRING",
+    "code": "SEO_META_TITLE",
+    "label": "DF - SEO Titolo",
+    "values": [
+     "Volantino Eurospin ${store_name}  ${store_address} - ${promo_description}"
+    ]
+   }
+  ],
+  "anticipation": 3
+ },
+ {
+  "identifier": "EUS-EIT-BLACKFRIDAY2026EUROSPINONLINE",
+  "brand": "EUS-EIT",
+  "storeBrandAlias": "eurospin-italia",
+  "code": "BLACKFRIDAY2026EUROSPINONLINE",
+  "alias": "black-friday-2026-eurospin-online",
+  "description": "Black Friday Eurospin Online",
+  "priority": 0,
+  "hidden": false,
+  "startDate": "20261105000000",
+  "endDate": "20261129000000",
+  "startTime": null,
+  "endTime": null,
+  "daysOfWeek": [],
+  "properties": [
+   {
+    "type": "FILE",
+    "code": "PREVIEW",
+    "label": "Anteprima",
+    "values": [
+     {
+      "uniqueId": "7d2474df-5ec4-45ed-a2eb-3fbf1c972cd8",
+      "name": "copertina-volantino-EOnline.jpg",
+      "extension": "jpg",
+      "image": true,
+      "mimeType": "image/jpeg",
+      "size": 239217,
+      "displaySize": "233 KB",
+      "width": 836,
+      "height": 981,
+      "pages": null,
+      "creationDate": "20261113163034",
+      "creationUser": "Sofia Agatoli",
+      "lastModifiedDate": null,
+      "lastModifiedUser": null,
+      "basename": "copertina-volantino-EOnline"
+     }
+    ]
+   },
+   {
+    "type": "FILE",
+    "code": "COVER",
+    "label": "DF - Preview dettaglio promozione desktop",
+    "values": [
+     {
+      "uniqueId": "88f67015-21a5-4202-b15b-c57b14c93269",
+      "name": "eurospin-online-header-desktop-2000x480-v01 copia.webp",
+      "extension": "webp",
+      "image": true,
+      "mimeType": "image/webp",
+      "size": 39294,
+      "displaySize": "38 KB",
+      "width": null,
+      "height": null,
+      "pages": null,
+      "creationDate": "20261110143348",
+      "creationUser": "Sofia Agatoli",
+      "lastModifiedDate": null,
+      "lastModifiedUser": null,
+      "basename": "eurospin-online-header-desktop-2000x480-v01 copia"
+     }
+    ]
+   },
+   {
+    "type": "FILE",
+    "code": "COVER_MOBILE",
+    "label": "DF - Preview dettaglio promozione mobile",
+    "values": [
+     {
+      "uniqueId": "95653731-e78b-4158-b89b-5654ad803426",
+      "name": "eurospin-online-header-mobile-1440x760-v01 copia.webp",
+      "extension": "webp",
+      "image": true,
+      "mimeType": "image/webp",
+      "size": 44280,
+      "displaySize": "43 KB",
+      "width": null,
+      "height": null,
+      "pages": null,
+      "creationDate": "20261110143348",
+      "creationUser": "Sofia Agatoli",
+      "lastModifiedDate": null,
+      "lastModifiedUser": null,
+      "basename": "eurospin-online-header-mobile-1440x760-v01 copia"
+     }
+    ]
+   },
+   {
+    "type": "FILE",
+    "code": "PDF",
+    "label": "PDF",
+    "values": []
+   },
+   {
+    "type": "STRING",
+    "code": "URL",
+    "label": "URL",
+    "values": [
+     "https://flyer.eurospin.com/it-it/volantino/promotion?code=BLACKFRIDAY2026EUROSPINONLINE"
+    ]
+   },
+   {
+    "type": "STRING",
+    "code": "PROMOTION_CODE",
+    "label": "Codice Promozione Uploader",
+    "values": [
+     "BLACKFRIDAY2026EUROSPINONLINE"
+    ]
+   },
+   {
+    "type": "BOOLEAN",
+    "code": "FILTER-PRODUCTS-BY-VALIDITY",
+    "label": "Filtra prodotti per validità",
+    "values": [
+     false
+    ]
+   },
+   {
+    "type": "BOOLEAN",
+    "code": "HIDE_VALIDITY_PERIOD_PROMO",
+    "label": "Nascondi periodo di validità per promozioni",
+    "values": [
+     true
+    ]
+   },
+   {
+    "type": "BOOLEAN",
+    "code": "HIDE_VALIDITY_PERIOD_PRODUCT",
+    "label": "Nascondi periodo di validità per prodotti",
+    "values": [
+     false
+    ]
+   },
+   {
+    "type": "LIST",
+    "code": "PROMOTION_VIEW_MODE",
+    "label": "DF - Modalità visualizzazione promozione",
+    "values": [
+     {
+      "key": "PRODUCTS_LIST",
+      "label": "Lista prodotti"
+     }
+    ]
+   },
+   {
+    "type": "STRING",
+    "code": "SEO_META_DESCRIPTION",
+    "label": "DF - SEO Description",
+    "values": [
+     "Sfoglia il volantino Eurospin ${store_name} e scopri le offerte valide dal ${promo_start|short_pattern}  al ${promo_end|short_pattern}."
+    ]
+   },
+   {
+    "type": "STRING",
+    "code": "SEO_H1",
+    "label": "DF - Seo H1",
+    "values": [
+     "Volantino Eurospin ${store_name} - ${promo_description}"
+    ]
+   },
+   {
+    "type": "STRING",
+    "code": "SEO_H2",
+    "label": "DF - Seo H2",
+    "values": [
+     "Offerte valide dal ${promo_start|short_pattern}  al ${promo_end|short_pattern}"
+    ]
+   },
+   {
+    "type": "STRING",
+    "code": "SEO_META_ROBOTS",
+    "label": "DF - SEO Robots",
+    "values": [
+     "index",
+     "follow"
+    ]
+   },
+   {
+    "type": "STRING",
+    "code": "SEO_META_TITLE",
+    "label": "DF - SEO Titolo",
+    "values": [
+     "Volantino Eurospin ${store_name}  ${store_address} - ${promo_description}"
+    ]
+   }
+  ],
+  "anticipation": 0
+ }
+]
