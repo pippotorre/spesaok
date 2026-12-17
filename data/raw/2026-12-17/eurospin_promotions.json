@@ -1,0 +1,190 @@
+[
+ {
+  "identifier": "EUS-EIT-202629IT",
+  "brand": "EUS-EIT",
+  "storeBrandAlias": "eurospin-italia",
+  "code": "202629IT",
+  "alias": "p29-2026-sapori-in-festa-natale",
+  "description": "SAPORI IN FESTA NATALE",
+  "priority": 0,
+  "hidden": false,
+  "startDate": "20261210000000",
+  "endDate": "20261224000000",
+  "startTime": null,
+  "endTime": null,
+  "daysOfWeek": [],
+  "properties": [
+   {
+    "type": "FILE",
+    "code": "PREVIEW",
+    "label": "Anteprima",
+    "values": [
+     {
+      "uniqueId": "e891c7dc-c782-42f7-872b-9d1afa900b1a",
+      "name": "01-202629it-eit-00.jpg",
+      "extension": "jpg",
+      "image": true,
+      "mimeType": "image/jpeg",
+      "size": 317275,
+      "displaySize": "309 KB",
+      "width": 1364,
+      "height": 1600,
+      "pages": null,
+      "creationDate": "20261202094458",
+      "creationUser": "RuleExecutor",
+      "lastModifiedDate": null,
+      "lastModifiedUser": null,
+      "basename": "01-202629it-eit-00"
+     }
+    ]
+   },
+   {
+    "type": "FILE",
+    "code": "COVER",
+    "label": "DF - Preview dettaglio promozione desktop",
+    "values": [
+     {
+      "uniqueId": "c431e599-ecbf-4139-9a09-bc010a39d567",
+      "name": "promo-sapori-in-festa-header-desktop-2000x480-v01 copia.webp",
+      "extension": "webp",
+      "image": true,
+      "mimeType": "image/webp",
+      "size": 80644,
+      "displaySize": "78 KB",
+      "width": null,
+      "height": null,
+      "pages": null,
+      "creationDate": "20261202120809",
+      "creationUser": "Sofia Agatoli",
+      "lastModifiedDate": null,
+      "lastModifiedUser": null,
+      "basename": "promo-sapori-in-festa-header-desktop-2000x480-v01 copia"
+     }
+    ]
+   },
+   {
+    "type": "FILE",
+    "code": "COVER_MOBILE",
+    "label": "DF - Preview dettaglio promozione mobile",
+    "values": [
+     {
+      "uniqueId": "576fcf2f-88d0-435a-81c0-6eb8fa3cde5f",
+      "name": "promo-sapori-in-festa-header-mobile-1440x760-v01 copia.webp",
+      "extension": "webp",
+      "image": true,
+      "mimeType": "image/webp",
+      "size": 72104,
+      "displaySize": "70 KB",
+      "width": null,
+      "height": null,
+      "pages": null,
+      "creationDate": "20261202120809",
+      "creationUser": "Sofia Agatoli",
+      "lastModifiedDate": null,
+      "lastModifiedUser": null,
+      "basename": "promo-sapori-in-festa-header-mobile-1440x760-v01 copia"
+     }
+    ]
+   },
+   {
+    "type": "FILE",
+    "code": "PDF",
+    "label": "PDF",
+    "values": []
+   },
+   {
+    "type": "STRING",
+    "code": "URL",
+    "label": "URL",
+    "values": [
+     "https://flyer.eurospin.com/it-it/promotions/{promotion.alias}?showPdf=true"
+    ]
+   },
+   {
+    "type": "STRING",
+    "code": "PROMOTION_CODE",
+    "label": "Codice Promozione Uploader",
+    "values": [
+     "202629IT"
+    ]
+   },
+   {
+    "type": "BOOLEAN",
+    "code": "FILTER-PRODUCTS-BY-VALIDITY",
+    "label": "Filtra prodotti per validità",
+    "values": [
+     false
+    ]
+   },
+   {
+    "type": "BOOLEAN",
+    "code": "HIDE_VALIDITY_PERIOD_PROMO",
+    "label": "Nascondi periodo di validità per promozioni",
+    "values": [
+     false
+    ]
+   },
+   {
+    "type": "BOOLEAN",
+    "code": "HIDE_VALIDITY_PERIOD_PRODUCT",
+    "label": "Nascondi periodo di validità per prodotti",
+    "values": [
+     false
+    ]
+   },
+   {
+    "type": "LIST",
+    "code": "PROMOTION_VIEW_MODE",
+    "label": "DF - Modalità visualizzazione promozione",
+    "values": [
+     {
+      "key": "PRODUCTS_LIST",
+      "label": "Lista prodotti"
+     }
+    ]
+   },
+   {
+    "type": "STRING",
+    "code": "SEO_META_DESCRIPTION",
+    "label": "DF - SEO Description",
+    "values": [
+     "Sfoglia il volantino Eurospin ${store_name} e scopri le offerte valide dal ${promo_start|short_pattern}  al ${promo_end|short_pattern}."
+    ]
+   },
+   {
+    "type": "STRING",
+    "code": "SEO_H1",
+    "label": "DF - Seo H1",
+    "values": [
+     "Volantino Eurospin ${store_name} - ${promo_description}"
+    ]
+   },
+   {
+    "type": "STRING",
+    "code": "SEO_H2",
+    "label": "DF - Seo H2",
+    "values": [
+     "Offerte valide dal ${promo_start|short_pattern}  al ${promo_end|short_pattern}"
+    ]
+   },
+   {
+    "type": "STRING",
+    "code": "SEO_META_ROBOTS",
+    "label": "DF - SEO Robots",
+    "values": [
+     "index",
+     "follow"
+    ]
+   },
+   {
+    "type": "STRING",
+    "code": "SEO_META_TITLE",
+    "label": "DF - SEO Titolo",
+    "values": [
+     "Volantino Eurospin ${store_name}  ${store_address} - ${promo_description}"
+    ]
+   }
+  ],
+  "anticipation": 3
+ }
+]

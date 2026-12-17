@@ -1,0 +1,5111 @@
+[
+ {
+  "id": "6b16ae6c-81f8-4793-a63e-01340ad301f2",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Speck Alto Adige IGP",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 2.98",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.2198,
+     "height": 0.2425,
+     "x": 0.7204999999999999,
+     "y": 0.0833
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "2.98"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "3",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Speck",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.8304,
+     "y": 0.25304999999999994
+    }
+   },
+   "google_vision_text": "SPECK ALTO ADIGE IGP il gigante SPECK ALTO ADIGE IGP il gigante 100 g al kg € 29,80 €2.98 ANCHE SU ALTRE 1000 PREZZO SEMPRE",
+   "shared_category_id": "14639",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6c-81f8-4793-a63e-01340ad301f2_20261207140238.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6c-81f8-4793-a63e-01340ad301f2_20261207140239.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6c-81f8-4793-a63e-01340ad301f2_20261207140239_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6c-81f8-4793-a63e-01340ad301f2_20261207140239_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6c-81f8-4793-a63e-01340ad301f2_big_20261207140239.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6c-81f8-4793-a63e-01340ad301f2_big_20261207140239.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6c-81f8-4793-a63e-01340ad301f2_big_20261207140239_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6c-81f8-4793-a63e-01340ad301f2_big_20261207140240_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6c-81f8-4793-a63e-01340ad301f2_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6c-81f8-4793-a63e-01340ad301f2_small_20261207140239.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6c-81f8-4793-a63e-01340ad301f2_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6c-81f8-4793-a63e-01340ad301f2_small_20261207140239_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6c-81f8-4793-a63e-01340ad301f2_mobile_20261207140239.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6c-81f8-4793-a63e-01340ad301f2_mobile_20261207140239.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6c-81f8-4793-a63e-01340ad301f2_mobile_20261207140239_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6c-81f8-4793-a63e-01340ad301f2_mobile_20261207140239_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6c-81f8-4793-a63e-01340ad301f2_20261207140239.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae6d-e6f4-4403-b470-002e0ad30124",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Maionese Tubo",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 0.89",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.23349999999999999,
+     "height": 0.2275,
+     "x": 0.0489,
+     "y": 0.3325
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "0.89"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "3",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Maionese",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.16565000000000002,
+     "y": 0.49175
+    }
+   },
+   "google_vision_text": "il gigante Maionese 143 g MAIONESE TUBO al kg € 6,22 €0.89 il gigante PREZZO SEMPRE 150ml/13",
+   "shared_category_id": "14716",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6d-e6f4-4403-b470-002e0ad30124_20261207140240.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6d-e6f4-4403-b470-002e0ad30124_20261207140240.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6d-e6f4-4403-b470-002e0ad30124_20261207140240_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6d-e6f4-4403-b470-002e0ad30124_20261207140240_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6d-e6f4-4403-b470-002e0ad30124_big_20261207140240.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6d-e6f4-4403-b470-002e0ad30124_big_20261207140240.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6d-e6f4-4403-b470-002e0ad30124_big_20261207140240_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6d-e6f4-4403-b470-002e0ad30124_big_20261207140240_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6d-e6f4-4403-b470-002e0ad30124_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6d-e6f4-4403-b470-002e0ad30124_small_20261207140240.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6d-e6f4-4403-b470-002e0ad30124_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6d-e6f4-4403-b470-002e0ad30124_small_20261207140241_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6d-e6f4-4403-b470-002e0ad30124_mobile_20261207140240.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6d-e6f4-4403-b470-002e0ad30124_mobile_20261207140240.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6d-e6f4-4403-b470-002e0ad30124_mobile_20261207140240_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6d-e6f4-4403-b470-002e0ad30124_mobile_20261207140241_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6d-e6f4-4403-b470-002e0ad30124_20261207140240.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae6e-68bc-4613-827d-00c00ad30124",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - 70 Dischetti Struccanti In Cotone",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 0.89",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.20979999999999996,
+     "height": 0.2408,
+     "x": 0.283,
+     "y": 0.5633
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "0.89"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "3",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Pulizia del viso",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.38789999999999997,
+     "y": 0.73186
+    }
+   },
+   "google_vision_text": "gigante Dischetti 70 DISCHETTI STRUCCANTI in cotone €0.89 il gigante PREZZO SEMPRE",
+   "shared_category_id": "13739",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6e-68bc-4613-827d-00c00ad30124_20261207140240.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6e-68bc-4613-827d-00c00ad30124_20261207140241.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6e-68bc-4613-827d-00c00ad30124_20261207140241_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6e-68bc-4613-827d-00c00ad30124_20261207140241_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6e-68bc-4613-827d-00c00ad30124_big_20261207140240.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6e-68bc-4613-827d-00c00ad30124_big_20261207140241.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6e-68bc-4613-827d-00c00ad30124_big_20261207140241_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6e-68bc-4613-827d-00c00ad30124_big_20261207140241_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6e-68bc-4613-827d-00c00ad30124_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6e-68bc-4613-827d-00c00ad30124_small_20261207140241.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6e-68bc-4613-827d-00c00ad30124_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6e-68bc-4613-827d-00c00ad30124_small_20261207140241_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6e-68bc-4613-827d-00c00ad30124_mobile_20261207140240.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6e-68bc-4613-827d-00c00ad30124_mobile_20261207140241.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6e-68bc-4613-827d-00c00ad30124_mobile_20261207140241_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6e-68bc-4613-827d-00c00ad30124_mobile_20261207140241_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6e-68bc-4613-827d-00c00ad30124_20261207140241.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae6f-8754-40ea-a331-006f0ad302dc",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Miele Millefiori",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 6.49",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.2299,
+     "height": 0.2425,
+     "x": 0.0496,
+     "y": 0.5641999999999999
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "6.49"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "3",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Miele Api",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.16455000000000003,
+     "y": 0.73395
+    }
+   },
+   "google_vision_text": "il gigante Miele MILLEFIORI MIELE MILLEFIORI 500 g al kg € 12,98 €6.49 il gigante ANCHE SU ALTES CO PREZZO SEMPRE ST",
+   "shared_category_id": "14781",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6f-8754-40ea-a331-006f0ad302dc_20261207140242.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6f-8754-40ea-a331-006f0ad302dc_20261207140242.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6f-8754-40ea-a331-006f0ad302dc_20261207140242_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6f-8754-40ea-a331-006f0ad302dc_20261207140243_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6f-8754-40ea-a331-006f0ad302dc_big_20261207140242.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6f-8754-40ea-a331-006f0ad302dc_big_20261207140242.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6f-8754-40ea-a331-006f0ad302dc_big_20261207140242_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6f-8754-40ea-a331-006f0ad302dc_big_20261207140243_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6f-8754-40ea-a331-006f0ad302dc_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6f-8754-40ea-a331-006f0ad302dc_small_20261207140242.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6f-8754-40ea-a331-006f0ad302dc_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6f-8754-40ea-a331-006f0ad302dc_small_20261207140243_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6f-8754-40ea-a331-006f0ad302dc_mobile_20261207140242.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6f-8754-40ea-a331-006f0ad302dc_mobile_20261207140243.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae6f-8754-40ea-a331-006f0ad302dc_mobile_20261207140242_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6f-8754-40ea-a331-006f0ad302dc_mobile_20261207140243_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae6f-8754-40ea-a331-006f0ad302dc_20261207140242.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae70-b21c-4951-ba8a-00e60ad3016a",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Minestrone Di Verdure",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 2.39",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.9784,
+     "height": 1,
+     "x": 0,
+     "y": 0
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "2.39"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "4",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Minestrone",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.4892,
+     "y": 0.7
+    }
+   },
+   "google_vision_text": "il gigante ⚫www.ilgigante.net il gigante MINESTRONE PREZZO BASSO SEMPRE SURGELATO di verdure MINESTRONE DI VERDURE 1000 g €239 il gigante ANCHE SU ALTRI 1000 PRODOTTI A MARCHIO. PREZZO BASSO DOTTO Ortaggi italiani ☑ FRUTTA B CALMENTE SURGE GELATO",
+   "shared_category_id": "14658",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae70-b21c-4951-ba8a-00e60ad3016a_20261207140242.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae70-b21c-4951-ba8a-00e60ad3016a_20261207140243.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae70-b21c-4951-ba8a-00e60ad3016a_20261207140242_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae70-b21c-4951-ba8a-00e60ad3016a_20261207140243_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae70-b21c-4951-ba8a-00e60ad3016a_big_20261207140242.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae70-b21c-4951-ba8a-00e60ad3016a_big_20261207140243.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae70-b21c-4951-ba8a-00e60ad3016a_big_20261207140242_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae70-b21c-4951-ba8a-00e60ad3016a_big_20261207140243_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae70-b21c-4951-ba8a-00e60ad3016a_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae70-b21c-4951-ba8a-00e60ad3016a_small_20261207140243.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae70-b21c-4951-ba8a-00e60ad3016a_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae70-b21c-4951-ba8a-00e60ad3016a_small_20261207140243_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae70-b21c-4951-ba8a-00e60ad3016a_mobile_20261207140242.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae70-b21c-4951-ba8a-00e60ad3016a_mobile_20261207140243.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae70-b21c-4951-ba8a-00e60ad3016a_mobile_20261207140243_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae70-b21c-4951-ba8a-00e60ad3016a_mobile_20261207140243_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae70-b21c-4951-ba8a-00e60ad3016a_20261207140243.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae71-3e44-4143-b45e-01590ad3016a",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Pannolini ",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 7.99",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.222,
+     "height": 0.24169999999999997,
+     "x": 0.7177,
+     "y": 0.5633
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "7.99"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "3",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Pannolini",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.8287,
+     "y": 0.7324900000000001
+    }
+   },
+   "google_vision_text": "il gigante Pannolini per bambini 11-25 k 5 JUNIOR PANNOLINI junior x 34/maxi x 40 €7.99 il gigante PREZZO SEMPRE enza",
+   "shared_category_id": "13217",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae71-3e44-4143-b45e-01590ad3016a_20261207140243.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae71-3e44-4143-b45e-01590ad3016a_20261207140243.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae71-3e44-4143-b45e-01590ad3016a_20261207140243_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae71-3e44-4143-b45e-01590ad3016a_20261207140243_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae71-3e44-4143-b45e-01590ad3016a_big_20261207140243.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae71-3e44-4143-b45e-01590ad3016a_big_20261207140243.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae71-3e44-4143-b45e-01590ad3016a_big_20261207140243_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae71-3e44-4143-b45e-01590ad3016a_big_20261207140244_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae71-3e44-4143-b45e-01590ad3016a_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae71-3e44-4143-b45e-01590ad3016a_small_20261207140243.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae71-3e44-4143-b45e-01590ad3016a_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae71-3e44-4143-b45e-01590ad3016a_small_20261207140244_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae71-3e44-4143-b45e-01590ad3016a_mobile_20261207140243.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae71-3e44-4143-b45e-01590ad3016a_mobile_20261207140243.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae71-3e44-4143-b45e-01590ad3016a_mobile_20261207140243_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae71-3e44-4143-b45e-01590ad3016a_mobile_20261207140244_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae71-3e44-4143-b45e-01590ad3016a_20261207140243.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae72-3618-4a3e-88fb-00340ad302dc",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Kefir Bianco",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 1.19",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.2198,
+     "height": 0.2367,
+     "x": 0.7213,
+     "y": 0.0883
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "1.19"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "5",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Yogurt da bere",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.8312,
+     "y": 0.25399
+    }
+   },
+   "google_vision_text": "gigante KEFIR BIANCO da latte di Montagna 480 g il gigante al kg €2,48 €119 PREZZO SEMPRE EFIR Mantagna",
+   "shared_category_id": "14517",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae72-3618-4a3e-88fb-00340ad302dc_20261207140244.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae72-3618-4a3e-88fb-00340ad302dc_20261207140245.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae72-3618-4a3e-88fb-00340ad302dc_20261207140244_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae72-3618-4a3e-88fb-00340ad302dc_20261207140245_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae72-3618-4a3e-88fb-00340ad302dc_big_20261207140244.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae72-3618-4a3e-88fb-00340ad302dc_big_20261207140245.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae72-3618-4a3e-88fb-00340ad302dc_big_20261207140244_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae72-3618-4a3e-88fb-00340ad302dc_big_20261207140245_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae72-3618-4a3e-88fb-00340ad302dc_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae72-3618-4a3e-88fb-00340ad302dc_small_20261207140245.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae72-3618-4a3e-88fb-00340ad302dc_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae72-3618-4a3e-88fb-00340ad302dc_small_20261207140245_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae72-3618-4a3e-88fb-00340ad302dc_mobile_20261207140244.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae72-3618-4a3e-88fb-00340ad302dc_mobile_20261207140245.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae72-3618-4a3e-88fb-00340ad302dc_mobile_20261207140244_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae72-3618-4a3e-88fb-00340ad302dc_mobile_20261207140245_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae72-3618-4a3e-88fb-00340ad302dc_20261207140245.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae72-8ec8-4d64-b0c0-01300ad30095",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Salame Milano",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 1.99",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.20979999999999996,
+     "height": 0.2408,
+     "x": 0.5022,
+     "y": 0.085
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "1.99"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "3",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Salame milano",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.6071,
+     "y": 0.25356
+    }
+   },
+   "google_vision_text": "100 g SALAME MILANO al kg € 19,90 €199 il gigante LE NOSTRE ECCELLENZE il gigante PREZZO SEMPRE",
+   "shared_category_id": "14631",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae72-8ec8-4d64-b0c0-01300ad30095_20261207140244.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae72-8ec8-4d64-b0c0-01300ad30095_20261207140244.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae72-8ec8-4d64-b0c0-01300ad30095_20261207140244_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae72-8ec8-4d64-b0c0-01300ad30095_20261207140244_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae72-8ec8-4d64-b0c0-01300ad30095_big_20261207140244.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae72-8ec8-4d64-b0c0-01300ad30095_big_20261207140244.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae72-8ec8-4d64-b0c0-01300ad30095_big_20261207140244_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae72-8ec8-4d64-b0c0-01300ad30095_big_20261207140245_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae72-8ec8-4d64-b0c0-01300ad30095_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae72-8ec8-4d64-b0c0-01300ad30095_small_20261207140245.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae72-8ec8-4d64-b0c0-01300ad30095_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae72-8ec8-4d64-b0c0-01300ad30095_small_20261207140245_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae72-8ec8-4d64-b0c0-01300ad30095_mobile_20261207140244.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae72-8ec8-4d64-b0c0-01300ad30095_mobile_20261207140244.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae72-8ec8-4d64-b0c0-01300ad30095_mobile_20261207140244_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae72-8ec8-4d64-b0c0-01300ad30095_mobile_20261207140245_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae72-8ec8-4d64-b0c0-01300ad30095_20261207140244.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae73-8174-4d10-a8bf-00520ad300d6",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Frollini Con Cereali ",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 1.59",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.23349999999999999,
+     "height": 0.225,
+     "x": 0.0489,
+     "y": 0.33419999999999994
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "1.59"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "5",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Frollini",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.16565000000000002,
+     "y": 0.49169999999999997
+    }
+   },
+   "google_vision_text": "il gigante FROLLINI CON CEREALI CROCCANTI FROLLINI CON CEREALI croccanti o frutta il gigante 250 g al kg € 6,36 €159 PREZZO SEMPRE",
+   "shared_category_id": "14795",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae73-8174-4d10-a8bf-00520ad300d6_20261207140245.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae73-8174-4d10-a8bf-00520ad300d6_20261207140246.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae73-8174-4d10-a8bf-00520ad300d6_20261207140246_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae73-8174-4d10-a8bf-00520ad300d6_20261207140246_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae73-8174-4d10-a8bf-00520ad300d6_big_20261207140246.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae73-8174-4d10-a8bf-00520ad300d6_big_20261207140246.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae73-8174-4d10-a8bf-00520ad300d6_big_20261207140246_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae73-8174-4d10-a8bf-00520ad300d6_big_20261207140246_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae73-8174-4d10-a8bf-00520ad300d6_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae73-8174-4d10-a8bf-00520ad300d6_small_20261207140246.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae73-8174-4d10-a8bf-00520ad300d6_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae73-8174-4d10-a8bf-00520ad300d6_small_20261207140246_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae73-8174-4d10-a8bf-00520ad300d6_mobile_20261207140245.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae73-8174-4d10-a8bf-00520ad300d6_mobile_20261207140246.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae73-8174-4d10-a8bf-00520ad300d6_mobile_20261207140246_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae73-8174-4d10-a8bf-00520ad300d6_mobile_20261207140246_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae73-8174-4d10-a8bf-00520ad300d6_20261207140246.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae73-b380-4c08-8440-00f80ad30163",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Salmone Affumicato Norvegese ",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 4.90",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.2112,
+     "height": 0.23,
+     "x": 0.5013999999999998,
+     "y": 0.3292
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "4.90"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "3",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Salmone affumicato",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.607,
+     "y": 0.4902
+    }
+   },
+   "google_vision_text": "SALMONE AFFUMICATO NORVEGESE a fette 100 g al kg € 49,00 €4.90 il gigante Salmone affumicato A FETTE il gigante PREZZO SEMPRE",
+   "shared_category_id": "14913",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae73-b380-4c08-8440-00f80ad30163_20261207140245.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae73-b380-4c08-8440-00f80ad30163_20261207140245.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae73-b380-4c08-8440-00f80ad30163_20261207140245_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae73-b380-4c08-8440-00f80ad30163_20261207140246_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae73-b380-4c08-8440-00f80ad30163_big_20261207140245.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae73-b380-4c08-8440-00f80ad30163_big_20261207140246.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae73-b380-4c08-8440-00f80ad30163_big_20261207140245_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae73-b380-4c08-8440-00f80ad30163_big_20261207140246_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae73-b380-4c08-8440-00f80ad30163_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae73-b380-4c08-8440-00f80ad30163_small_20261207140246.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae73-b380-4c08-8440-00f80ad30163_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae73-b380-4c08-8440-00f80ad30163_small_20261207140246_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae73-b380-4c08-8440-00f80ad30163_mobile_20261207140245.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae73-b380-4c08-8440-00f80ad30163_mobile_20261207140246.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae73-b380-4c08-8440-00f80ad30163_mobile_20261207140245_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae73-b380-4c08-8440-00f80ad30163_mobile_20261207140246_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae73-b380-4c08-8440-00f80ad30163_20261207140245.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae74-46d4-40d6-85b4-01640ad30051",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - 6 Plumcake ",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 0.99",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.2155,
+     "height": 0.24,
+     "x": 0.5007,
+     "y": 0.0858
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "0.99"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "5",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Plum cake",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.60845,
+     "y": 0.2538
+    }
+   },
+   "google_vision_text": "C il gigante Plumcake CON YOUURT 6 PLUMCAKE preparati con yogurt il gigante 198 g al kg € 5,00 €0.99 PREZZO SEMPRE",
+   "shared_category_id": "14822",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae74-46d4-40d6-85b4-01640ad30051_20261207140247.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae74-46d4-40d6-85b4-01640ad30051_20261207140247.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae74-46d4-40d6-85b4-01640ad30051_20261207140247_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae74-46d4-40d6-85b4-01640ad30051_20261207140247_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae74-46d4-40d6-85b4-01640ad30051_big_20261207140247.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae74-46d4-40d6-85b4-01640ad30051_big_20261207140247.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae74-46d4-40d6-85b4-01640ad30051_big_20261207140247_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae74-46d4-40d6-85b4-01640ad30051_big_20261207140247_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae74-46d4-40d6-85b4-01640ad30051_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae74-46d4-40d6-85b4-01640ad30051_small_20261207140247.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae74-46d4-40d6-85b4-01640ad30051_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae74-46d4-40d6-85b4-01640ad30051_small_20261207140248_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae74-46d4-40d6-85b4-01640ad30051_mobile_20261207140247.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae74-46d4-40d6-85b4-01640ad30051_mobile_20261207140247.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae74-46d4-40d6-85b4-01640ad30051_mobile_20261207140247_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae74-46d4-40d6-85b4-01640ad30051_mobile_20261207140248_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae74-46d4-40d6-85b4-01640ad30051_20261207140247.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae74-6fbc-40df-ae33-00cc0ad3005c",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Piada Sfogliata ",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 0.98",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.2091,
+     "height": 0.23,
+     "x": 0.28590000000000004,
+     "y": 0.3292
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "0.98"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "3",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Piadine",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.39044999999999996,
+     "y": 0.4902
+    }
+   },
+   "google_vision_text": "PIADA SFOGLIATA confezione x 3 390 g il gigante PIADA SFOGLIATA il gigante al kg € 2,51 390g €0.98 PREZZO SEMPRE",
+   "shared_category_id": "14746",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae74-6fbc-40df-ae33-00cc0ad3005c_20261207140246.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae74-6fbc-40df-ae33-00cc0ad3005c_20261207140246.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae74-6fbc-40df-ae33-00cc0ad3005c_20261207140246_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae74-6fbc-40df-ae33-00cc0ad3005c_20261207140247_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae74-6fbc-40df-ae33-00cc0ad3005c_big_20261207140246.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae74-6fbc-40df-ae33-00cc0ad3005c_big_20261207140246.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae74-6fbc-40df-ae33-00cc0ad3005c_big_20261207140246_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae74-6fbc-40df-ae33-00cc0ad3005c_big_20261207140247_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae74-6fbc-40df-ae33-00cc0ad3005c_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae74-6fbc-40df-ae33-00cc0ad3005c_small_20261207140246.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae74-6fbc-40df-ae33-00cc0ad3005c_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae74-6fbc-40df-ae33-00cc0ad3005c_small_20261207140247_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae74-6fbc-40df-ae33-00cc0ad3005c_mobile_20261207140246.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae74-6fbc-40df-ae33-00cc0ad3005c_mobile_20261207140247.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae74-6fbc-40df-ae33-00cc0ad3005c_mobile_20261207140246_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae74-6fbc-40df-ae33-00cc0ad3005c_mobile_20261207140247_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae74-6fbc-40df-ae33-00cc0ad3005c_20261207140246.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae75-72c0-412e-8b27-452c0ad300d6",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Mozzarella Tris",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 2.29",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.23129999999999998,
+     "height": 0.2483,
+     "x": 0.0481,
+     "y": 0.0783
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "2.29"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "3",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Mozzarella",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.16375,
+     "y": 0.25211
+    }
+   },
+   "google_vision_text": "il gigante Mozzarella FRESCO TRIS MOZZARELLA TRIS 3x100 g al kg € 7,63 €2.29 il gigante PRODOTT A MONG PREZZO SEMPRE 3",
+   "shared_category_id": "14535",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae75-72c0-412e-8b27-452c0ad300d6_20261207140247.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae75-72c0-412e-8b27-452c0ad300d6_20261207140248.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae75-72c0-412e-8b27-452c0ad300d6_20261207140247_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae75-72c0-412e-8b27-452c0ad300d6_20261207140248_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae75-72c0-412e-8b27-452c0ad300d6_big_20261207140247.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae75-72c0-412e-8b27-452c0ad300d6_big_20261207140248.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae75-72c0-412e-8b27-452c0ad300d6_big_20261207140247_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae75-72c0-412e-8b27-452c0ad300d6_big_20261207140248_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae75-72c0-412e-8b27-452c0ad300d6_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae75-72c0-412e-8b27-452c0ad300d6_small_20261207140248.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae75-72c0-412e-8b27-452c0ad300d6_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae75-72c0-412e-8b27-452c0ad300d6_small_20261207140248_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae75-72c0-412e-8b27-452c0ad300d6_mobile_20261207140247.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae75-72c0-412e-8b27-452c0ad300d6_mobile_20261207140248.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae75-72c0-412e-8b27-452c0ad300d6_mobile_20261207140247_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae75-72c0-412e-8b27-452c0ad300d6_mobile_20261207140248_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae75-72c0-412e-8b27-452c0ad300d6_20261207140248.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae76-b690-40c2-95fd-00ee0ad302eb",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Grana Padano DOP Grattugiato",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 1.59",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.2191,
+     "height": 0.2292,
+     "x": 0.7177,
+     "y": 0.33
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "1.59"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "3",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Formaggio Grattugiato",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.8272499999999999,
+     "y": 0.49044000000000004
+    }
+   },
+   "google_vision_text": "GRANA DADANO GRANA PADANO DOP GRATTUGIATO il gigante GRANA PADANO DOP GRATTUGIATO il gigante 100 g al kg € 15,90 €1.59 ANCHE SU ALTTE 1000 PREZZO SEMPRE",
+   "shared_category_id": "16185",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae76-b690-40c2-95fd-00ee0ad302eb_20261207140248.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae76-b690-40c2-95fd-00ee0ad302eb_20261207140249.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae76-b690-40c2-95fd-00ee0ad302eb_20261207140248_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae76-b690-40c2-95fd-00ee0ad302eb_20261207140249_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae76-b690-40c2-95fd-00ee0ad302eb_big_20261207140248.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae76-b690-40c2-95fd-00ee0ad302eb_big_20261207140249.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae76-b690-40c2-95fd-00ee0ad302eb_big_20261207140248_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae76-b690-40c2-95fd-00ee0ad302eb_big_20261207140249_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae76-b690-40c2-95fd-00ee0ad302eb_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae76-b690-40c2-95fd-00ee0ad302eb_small_20261207140249.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae76-b690-40c2-95fd-00ee0ad302eb_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae76-b690-40c2-95fd-00ee0ad302eb_small_20261207140249_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae76-b690-40c2-95fd-00ee0ad302eb_mobile_20261207140248.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae76-b690-40c2-95fd-00ee0ad302eb_mobile_20261207140249.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae76-b690-40c2-95fd-00ee0ad302eb_mobile_20261207140249_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae76-b690-40c2-95fd-00ee0ad302eb_mobile_20261207140249_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae76-b690-40c2-95fd-00ee0ad302eb_20261207140249.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae76-f3a4-4eb4-9f91-01920ad301f2",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Latte UHT Intero Microfiltrato",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 0.99",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.222,
+     "height": 0.2292,
+     "x": 0.7177,
+     "y": 0.3308
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "0.99"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "5",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Latte uht",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.8287,
+     "y": 0.49123999999999995
+    }
+   },
+   "google_vision_text": "LATTE UHT INTERO MICROFILTRATO 1 litro €0.99 il gigante il gigante Latte UNT MICROFILTRATO INTERO ANCHE BU ALTE OD PREZZO SEMPRE де",
+   "shared_category_id": "14524",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae76-f3a4-4eb4-9f91-01920ad301f2_20261207140248.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae76-f3a4-4eb4-9f91-01920ad301f2_20261207140248.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae76-f3a4-4eb4-9f91-01920ad301f2_20261207140248_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae76-f3a4-4eb4-9f91-01920ad301f2_20261207140249_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae76-f3a4-4eb4-9f91-01920ad301f2_big_20261207140248.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae76-f3a4-4eb4-9f91-01920ad301f2_big_20261207140248.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae76-f3a4-4eb4-9f91-01920ad301f2_big_20261207140248_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae76-f3a4-4eb4-9f91-01920ad301f2_big_20261207140249_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae76-f3a4-4eb4-9f91-01920ad301f2_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae76-f3a4-4eb4-9f91-01920ad301f2_small_20261207140249.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae76-f3a4-4eb4-9f91-01920ad301f2_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae76-f3a4-4eb4-9f91-01920ad301f2_small_20261207140249_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae76-f3a4-4eb4-9f91-01920ad301f2_mobile_20261207140248.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae76-f3a4-4eb4-9f91-01920ad301f2_mobile_20261207140249.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae76-f3a4-4eb4-9f91-01920ad301f2_mobile_20261207140248_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae76-f3a4-4eb4-9f91-01920ad301f2_mobile_20261207140249_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae76-f3a4-4eb4-9f91-01920ad301f2_20261207140248.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae77-17e0-4759-b64c-00690ad302eb",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Tè Verde",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 0.99",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.2134,
+     "height": 0.22830000000000003,
+     "x": 0.5007,
+     "y": 0.33
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "0.99"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "5",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "The",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.6074,
+     "y": 0.48980999999999997
+    }
+   },
+   "google_vision_text": "il gigante Jè Verde 25 42g TÈ VERDE 25 filtri al kg € 23,57 €0.99 il gigante PREZZO SEMPRE",
+   "shared_category_id": "15032",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae77-17e0-4759-b64c-00690ad302eb_20261207140249.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae77-17e0-4759-b64c-00690ad302eb_20261207140250.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae77-17e0-4759-b64c-00690ad302eb_20261207140249_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae77-17e0-4759-b64c-00690ad302eb_20261207140250_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae77-17e0-4759-b64c-00690ad302eb_big_20261207140249.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae77-17e0-4759-b64c-00690ad302eb_big_20261207140250.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae77-17e0-4759-b64c-00690ad302eb_big_20261207140249_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae77-17e0-4759-b64c-00690ad302eb_big_20261207140250_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae77-17e0-4759-b64c-00690ad302eb_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae77-17e0-4759-b64c-00690ad302eb_small_20261207140250.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae77-17e0-4759-b64c-00690ad302eb_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae77-17e0-4759-b64c-00690ad302eb_small_20261207140250_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae77-17e0-4759-b64c-00690ad302eb_mobile_20261207140249.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae77-17e0-4759-b64c-00690ad302eb_mobile_20261207140250.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae77-17e0-4759-b64c-00690ad302eb_mobile_20261207140249_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae77-17e0-4759-b64c-00690ad302eb_mobile_20261207140250_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae77-17e0-4759-b64c-00690ad302eb_20261207140250.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae77-8ecc-421c-a1a2-00e00ad30124",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Bresaola Della Valtellina IGP",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 3.99",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.2112,
+     "height": 0.24420000000000003,
+     "x": 0.2838,
+     "y": 0.0817
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "3.99"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "3",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Bresaola",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.3894,
+     "y": 0.25264000000000003
+    }
+   },
+   "google_vision_text": "BRESAOLA DELLA VALTELLINA IGP 100 g al kg € 39,90 €3.99 gigante BRESAOLA DELLA VALTELLINA IGE il gigante PREZZO SEMPRE",
+   "shared_category_id": "14638",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae77-8ecc-421c-a1a2-00e00ad30124_20261207140249.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae77-8ecc-421c-a1a2-00e00ad30124_20261207140250.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae77-8ecc-421c-a1a2-00e00ad30124_20261207140250_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae77-8ecc-421c-a1a2-00e00ad30124_20261207140250_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae77-8ecc-421c-a1a2-00e00ad30124_big_20261207140249.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae77-8ecc-421c-a1a2-00e00ad30124_big_20261207140250.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae77-8ecc-421c-a1a2-00e00ad30124_big_20261207140249_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae77-8ecc-421c-a1a2-00e00ad30124_big_20261207140250_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae77-8ecc-421c-a1a2-00e00ad30124_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae77-8ecc-421c-a1a2-00e00ad30124_small_20261207140250.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae77-8ecc-421c-a1a2-00e00ad30124_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae77-8ecc-421c-a1a2-00e00ad30124_small_20261207140250_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae77-8ecc-421c-a1a2-00e00ad30124_mobile_20261207140249.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae77-8ecc-421c-a1a2-00e00ad30124_mobile_20261207140250.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae77-8ecc-421c-a1a2-00e00ad30124_mobile_20261207140249_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae77-8ecc-421c-a1a2-00e00ad30124_mobile_20261207140250_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae77-8ecc-421c-a1a2-00e00ad30124_20261207140250.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae78-1e94-43ee-8084-01a10ad30236",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Mozzarella Per Pizza",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 2.99",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.22699999999999998,
+     "height": 0.2433,
+     "x": 0.7184,
+     "y": 0.5641999999999999
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "2.99"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "5",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Mozzarella",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.8319000000000001,
+     "y": 0.7345099999999999
+    }
+   },
+   "google_vision_text": "gigante Mozzarella 400pe MOZZARELLA PER PIZZA 400 g al kg € 7,48 €2.99 il gigante PREZZO SEMPRE",
+   "shared_category_id": "14535",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae78-1e94-43ee-8084-01a10ad30236_20261207140250.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-1e94-43ee-8084-01a10ad30236_20261207140251.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae78-1e94-43ee-8084-01a10ad30236_20261207140250_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-1e94-43ee-8084-01a10ad30236_20261207140251_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae78-1e94-43ee-8084-01a10ad30236_big_20261207140250.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-1e94-43ee-8084-01a10ad30236_big_20261207140251.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae78-1e94-43ee-8084-01a10ad30236_big_20261207140250_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-1e94-43ee-8084-01a10ad30236_big_20261207140251_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae78-1e94-43ee-8084-01a10ad30236_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-1e94-43ee-8084-01a10ad30236_small_20261207140251.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae78-1e94-43ee-8084-01a10ad30236_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-1e94-43ee-8084-01a10ad30236_small_20261207140251_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae78-1e94-43ee-8084-01a10ad30236_mobile_20261207140250.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-1e94-43ee-8084-01a10ad30236_mobile_20261207140251.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae78-1e94-43ee-8084-01a10ad30236_mobile_20261207140251_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-1e94-43ee-8084-01a10ad30236_mobile_20261207140251_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-1e94-43ee-8084-01a10ad30236_20261207140251.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae78-3604-48e3-99be-018b0ad30227",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Pavimenti Lavanda/Limone",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 0.99",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.2119,
+     "height": 0.2408,
+     "x": 0.5013999999999998,
+     "y": 0.5617
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "0.99"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "3",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Pulizia pavimenti",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.60735,
+     "y": 0.7302599999999999
+    }
+   },
+   "google_vision_text": "DETERSIVO PAVIMENTI LAVANDA/LIMONE 1000ml giganto LAVANDA il gigante €0.99 PREZZO BAS SEMPRE",
+   "shared_category_id": "15216",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae78-3604-48e3-99be-018b0ad30227_20261207140250.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-3604-48e3-99be-018b0ad30227_20261207140251.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae78-3604-48e3-99be-018b0ad30227_20261207140251_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-3604-48e3-99be-018b0ad30227_20261207140251_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae78-3604-48e3-99be-018b0ad30227_big_20261207140250.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-3604-48e3-99be-018b0ad30227_big_20261207140251.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae78-3604-48e3-99be-018b0ad30227_big_20261207140251_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-3604-48e3-99be-018b0ad30227_big_20261207140251_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae78-3604-48e3-99be-018b0ad30227_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-3604-48e3-99be-018b0ad30227_small_20261207140251.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae78-3604-48e3-99be-018b0ad30227_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-3604-48e3-99be-018b0ad30227_small_20261207140251_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae78-3604-48e3-99be-018b0ad30227_mobile_20261207140251.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-3604-48e3-99be-018b0ad30227_mobile_20261207140251.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae78-3604-48e3-99be-018b0ad30227_mobile_20261207140251_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-3604-48e3-99be-018b0ad30227_mobile_20261207140251_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-3604-48e3-99be-018b0ad30227_20261207140251.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae78-ba40-4788-9716-010f0ad30070",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Pesto Alla Genovese Con O Senza Aglio",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 1.49",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.2076,
+     "height": 0.23919999999999997,
+     "x": 0.2881,
+     "y": 0.0867
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "1.49"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "7",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Pesto",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.3919,
+     "y": 0.25414000000000003
+    }
+   },
+   "google_vision_text": "PESTO ALLA GENOVESE con o senza aglio 190 g al kg € 7,84 €149 il gigante Pesto il gigante PREZZO SEMPRE",
+   "shared_category_id": "14715",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae78-ba40-4788-9716-010f0ad30070_20261207140250.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-ba40-4788-9716-010f0ad30070_20261207140251.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae78-ba40-4788-9716-010f0ad30070_20261207140250_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-ba40-4788-9716-010f0ad30070_20261207140251_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae78-ba40-4788-9716-010f0ad30070_big_20261207140250.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-ba40-4788-9716-010f0ad30070_big_20261207140251.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae78-ba40-4788-9716-010f0ad30070_big_20261207140250_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-ba40-4788-9716-010f0ad30070_big_20261207140251_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae78-ba40-4788-9716-010f0ad30070_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-ba40-4788-9716-010f0ad30070_small_20261207140251.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae78-ba40-4788-9716-010f0ad30070_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-ba40-4788-9716-010f0ad30070_small_20261207140251_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae78-ba40-4788-9716-010f0ad30070_mobile_20261207140250.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-ba40-4788-9716-010f0ad30070_mobile_20261207140251.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae78-ba40-4788-9716-010f0ad30070_mobile_20261207140251_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-ba40-4788-9716-010f0ad30070_mobile_20261207140251_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae78-ba40-4788-9716-010f0ad30070_20261207140251.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae79-0774-4f8e-bf48-4b3e0ad301d1",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Polpa Fine Di Pomodoro",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 1.19",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.2328,
+     "height": 0.23919999999999997,
+     "x": 0.0496,
+     "y": 0.0875
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "1.19"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "7",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Pomodori pelati",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.166,
+     "y": 0.25493999999999994
+    }
+   },
+   "google_vision_text": "il gigante POLPA FINE DI POMODORO 420g (2x210g) POLPA FINE DI POMODORO 2x210 g al kg € 2,83 €1.19 il gigante PREZZO SEMPRE POMIDORD ALAND",
+   "shared_category_id": "14718",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae79-0774-4f8e-bf48-4b3e0ad301d1_20261207140252.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae79-0774-4f8e-bf48-4b3e0ad301d1_20261207140252.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae79-0774-4f8e-bf48-4b3e0ad301d1_20261207140252_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae79-0774-4f8e-bf48-4b3e0ad301d1_20261207140252_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae79-0774-4f8e-bf48-4b3e0ad301d1_big_20261207140252.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae79-0774-4f8e-bf48-4b3e0ad301d1_big_20261207140252.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae79-0774-4f8e-bf48-4b3e0ad301d1_big_20261207140252_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae79-0774-4f8e-bf48-4b3e0ad301d1_big_20261207140252_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae79-0774-4f8e-bf48-4b3e0ad301d1_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae79-0774-4f8e-bf48-4b3e0ad301d1_small_20261207140252.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae79-0774-4f8e-bf48-4b3e0ad301d1_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae79-0774-4f8e-bf48-4b3e0ad301d1_small_20261207140252_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae79-0774-4f8e-bf48-4b3e0ad301d1_mobile_20261207140252.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae79-0774-4f8e-bf48-4b3e0ad301d1_mobile_20261207140252.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae79-0774-4f8e-bf48-4b3e0ad301d1_mobile_20261207140252_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae79-0774-4f8e-bf48-4b3e0ad301d1_mobile_20261207140252_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae79-0774-4f8e-bf48-4b3e0ad301d1_20261207140252.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae79-4ec0-4eb4-8142-010c0ad302eb",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Succo Di Frutta",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 2.75",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.2119,
+     "height": 0.2425,
+     "x": 0.2845,
+     "y": 0.0833
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "2.75"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "5",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Succhi di frutta",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.39044999999999996,
+     "y": 0.25304999999999994
+    }
+   },
+   "google_vision_text": "gigante Succo Polpa d Pesca 1200 gigante Succo e Polpa di Pera SUCCO DI FRUTTA gusti assortiti il gigante 6x20 cl all €2,29 €2.75 PREZZO SEMPRE",
+   "shared_category_id": "15039",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae79-4ec0-4eb4-8142-010c0ad302eb_20261207140251.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae79-4ec0-4eb4-8142-010c0ad302eb_20261207140252.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae79-4ec0-4eb4-8142-010c0ad302eb_20261207140252_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae79-4ec0-4eb4-8142-010c0ad302eb_20261207140252_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae79-4ec0-4eb4-8142-010c0ad302eb_big_20261207140251.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae79-4ec0-4eb4-8142-010c0ad302eb_big_20261207140252.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae79-4ec0-4eb4-8142-010c0ad302eb_big_20261207140252_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae79-4ec0-4eb4-8142-010c0ad302eb_big_20261207140252_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae79-4ec0-4eb4-8142-010c0ad302eb_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae79-4ec0-4eb4-8142-010c0ad302eb_small_20261207140252.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae79-4ec0-4eb4-8142-010c0ad302eb_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae79-4ec0-4eb4-8142-010c0ad302eb_small_20261207140252_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae79-4ec0-4eb4-8142-010c0ad302eb_mobile_20261207140252.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae79-4ec0-4eb4-8142-010c0ad302eb_mobile_20261207140252.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae79-4ec0-4eb4-8142-010c0ad302eb_mobile_20261207140252_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae79-4ec0-4eb4-8142-010c0ad302eb_mobile_20261207140252_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae79-4ec0-4eb4-8142-010c0ad302eb_20261207140252.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae7a-0b20-4d22-ae65-00750ad3016a",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Ravioli Al Brasato",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 1.59",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.9591,
+     "height": 1,
+     "x": 0.0216,
+     "y": 0
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "1.59"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "6",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Ravioli",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.50115,
+     "y": 0.7
+    }
+   },
+   "google_vision_text": "il gigante ⚫www.ilgigante.net⚫ PREZZO BASSO SEMPRE 2 PORZIONI MINUTI DI COTTURA il gigante RAVIOLI al brasato GRANO ITALIANO 250ge PASTA FRESCA ALL'UOVO CON RIPIENO DI CARNE BRASATA. INGREDIENTI: pasta 55%: farina di GRAMO tenero 63% -35% sul prodotto finito, UOVA 17% -9% sul totale, acqua, semola di GRANO duro. Ripleno 45%: carne cotta di suino (carne di suino, sale, destrosio, aromi naturali), came brasata 16% -7,5% sul prodotto finito (carne suina, carne bovina, cipolla, carote, aglio, fibra di carota, vino rosso, sale, piante aromatiche, noce moscata), acqua, pangrattato (farina di GRANO tenero, sale), siero di LATTE in polvere, aroma naturale, sale, pepe. Può contenere FRUTTA A GUSCIO, SOLA SENAPE DA CONSUMARE ENTRO: vedi data indicata sul fronte della confezione. Da consumare previa cottura. Prodotto confezionato in atmosfera protettiva: non forare la confezione. MODALITÀ DI CONSERVAZIONE: conservare in frigorifero a -4/6°C. Una volta aperta la confezione, conservare in frigorifero e consumare entro 3 giorni. MODALITÀ DI PREPARAZIONE: cuocere in abbondante acqua bollente salata per dirca 3 minuti, scolare e condire a piacere DICHIARAZIONE NUTRIZIONALE Disn&is, 342-Bresso VALOR Mezionato nello HE Confine, 1585 Energla PER 100 PER PORDONE DI PROCCITO (125 g) k 1005 1254 ARAM\" \"ARAR ASTON k 8400 RFERMENDO DE UN ADURTO MEDIO 400/20000 FABBISOGNO PUÒ ESSERE RAVIOLI AL BRASATO kcal 258 kcal 297 15% cl 2000 DIVERSO A SECONDA DEL ENZIATA Grad Said piste Carboidrati 948 960 9% 70 91.9 9 24 12% 9.38 94% di cui zuccheri il gigante Fibre 50 12 63 7% 15 DELTA I 920 A FCA SOSA 9250 ENERGIA 990 FOR MTRENT BALLA PORZIONE REPETIO AGUIARUM TO COMME Proteine 250 g Sale al kg € 6,36 589 90913 25% 914 18 29% LA CONFEZIONE CONTIENE 2 PORZION 50 9 €159 ANCHE SU ALTRI 1000 PRODOTTI A MARCHIO. PREZZO BASSO SEMPRE 00 4505 20 L'immagine ha i solo scopo di presentare il prodotto.",
+   "shared_category_id": "14874",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7a-0b20-4d22-ae65-00750ad3016a_20261207140252.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7a-0b20-4d22-ae65-00750ad3016a_20261207140253.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7a-0b20-4d22-ae65-00750ad3016a_20261207140252_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7a-0b20-4d22-ae65-00750ad3016a_20261207140253_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7a-0b20-4d22-ae65-00750ad3016a_big_20261207140252.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7a-0b20-4d22-ae65-00750ad3016a_big_20261207140253.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7a-0b20-4d22-ae65-00750ad3016a_big_20261207140252_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7a-0b20-4d22-ae65-00750ad3016a_big_20261207140253_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7a-0b20-4d22-ae65-00750ad3016a_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7a-0b20-4d22-ae65-00750ad3016a_small_20261207140253.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7a-0b20-4d22-ae65-00750ad3016a_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7a-0b20-4d22-ae65-00750ad3016a_small_20261207140253_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7a-0b20-4d22-ae65-00750ad3016a_mobile_20261207140252.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7a-0b20-4d22-ae65-00750ad3016a_mobile_20261207140253.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7a-0b20-4d22-ae65-00750ad3016a_mobile_20261207140252_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7a-0b20-4d22-ae65-00750ad3016a_mobile_20261207140253_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7a-0b20-4d22-ae65-00750ad3016a_20261207140253.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae7a-fd74-4e8e-baf6-00fe0ad30095",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Pasta All'Uovo Tagliatelle/ Fettuccine",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 2.19",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.2198,
+     "height": 0.2433,
+     "x": 0.7204999999999999,
+     "y": 0.0825
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "2.19"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "7",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Pasta all'uovo",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.8304,
+     "y": 0.25281
+    }
+   },
+   "google_vision_text": "il gigante PASTA ALL'UOVO Tagliatelle PASTA ALL'UOVO tagliatelle/fettuccine 500 g al kg € 4,38 €219 il gigante PRICOTTA MARCH PREZZO SEMPRE 500ge",
+   "shared_category_id": "14875",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7a-fd74-4e8e-baf6-00fe0ad30095_20261207140253.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7a-fd74-4e8e-baf6-00fe0ad30095_20261207140253.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7a-fd74-4e8e-baf6-00fe0ad30095_20261207140253_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7a-fd74-4e8e-baf6-00fe0ad30095_20261207140253_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7a-fd74-4e8e-baf6-00fe0ad30095_big_20261207140253.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7a-fd74-4e8e-baf6-00fe0ad30095_big_20261207140253.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7a-fd74-4e8e-baf6-00fe0ad30095_big_20261207140253_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7a-fd74-4e8e-baf6-00fe0ad30095_big_20261207140253_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7a-fd74-4e8e-baf6-00fe0ad30095_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7a-fd74-4e8e-baf6-00fe0ad30095_small_20261207140253.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7a-fd74-4e8e-baf6-00fe0ad30095_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7a-fd74-4e8e-baf6-00fe0ad30095_small_20261207140253_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7a-fd74-4e8e-baf6-00fe0ad30095_mobile_20261207140253.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7a-fd74-4e8e-baf6-00fe0ad30095_mobile_20261207140253.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7a-fd74-4e8e-baf6-00fe0ad30095_mobile_20261207140253_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7a-fd74-4e8e-baf6-00fe0ad30095_mobile_20261207140253_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7a-fd74-4e8e-baf6-00fe0ad30095_20261207140253.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae7b-5d10-4ff5-b018-01580ad30095",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Yogurt Greco Bianco 0% O 10% Grassi",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 1.65",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.2141,
+     "height": 0.24,
+     "x": 0.283,
+     "y": 0.5633
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "1.65"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "5",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Yogurt greco",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.39004999999999995,
+     "y": 0.7313000000000001
+    }
+   },
+   "google_vision_text": "nnnnnnnnil gigante nnn YOGURI GRECO Magro Bianco 3000(2x1500 ww 0% YOGURT GRECO BIANCO 0% o 10% grassi 2x150 g al kg € 5,50 €1.65 il gigante ANCHE SU ALTRE 1000 PREZZO SEMPRE",
+   "shared_category_id": "14513",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7b-5d10-4ff5-b018-01580ad30095_20261207140253.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7b-5d10-4ff5-b018-01580ad30095_20261207140253.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7b-5d10-4ff5-b018-01580ad30095_20261207140253_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7b-5d10-4ff5-b018-01580ad30095_20261207140254_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7b-5d10-4ff5-b018-01580ad30095_big_20261207140253.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7b-5d10-4ff5-b018-01580ad30095_big_20261207140253.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7b-5d10-4ff5-b018-01580ad30095_big_20261207140253_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7b-5d10-4ff5-b018-01580ad30095_big_20261207140254_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7b-5d10-4ff5-b018-01580ad30095_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7b-5d10-4ff5-b018-01580ad30095_small_20261207140254.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7b-5d10-4ff5-b018-01580ad30095_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7b-5d10-4ff5-b018-01580ad30095_small_20261207140254_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7b-5d10-4ff5-b018-01580ad30095_mobile_20261207140253.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7b-5d10-4ff5-b018-01580ad30095_mobile_20261207140254.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7b-5d10-4ff5-b018-01580ad30095_mobile_20261207140253_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7b-5d10-4ff5-b018-01580ad30095_mobile_20261207140254_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7b-5d10-4ff5-b018-01580ad30095_20261207140253.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae7c-9c58-46e0-82cd-006f0ad3015f",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Detersivo  Liquido Per Lavatrice",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 2.99",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.9727000000000001,
+     "height": 1,
+     "x": 0.0057,
+     "y": 0
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "2.99"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "8",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Detersivo lavatrice",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.49205000000000004,
+     "y": 0.7
+    }
+   },
+   "google_vision_text": "FINO AL 20 GENNAIO il gigante • www.ilgigante.net⚫ PREZZO BASSO SEMPRE FORMULA CONCENTRATA il gigante LIQUIDO LAVATRICE CLASSICO DERMATOLOGICAMENTE TESTATO DETERSIVO LIQUIDO per lavatrice assortito 30 lavaggi €2.99 il gigante ANCHE SU ALTRI 1000 PRODOTTI A MARCHIO. PREZZO BASSO SEMPRE ATTIVO GIA A BASSE 20°C WW.C TEMPERATURE 30 FLACONE A CON IL 50% DI PLASTICA RICICLATA Efficace contro le macchie ostinate EXTRA BRILLANTEZZA",
+   "shared_category_id": "15155",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7c-9c58-46e0-82cd-006f0ad3015f_20261207140254.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-9c58-46e0-82cd-006f0ad3015f_20261207140255.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7c-9c58-46e0-82cd-006f0ad3015f_20261207140254_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-9c58-46e0-82cd-006f0ad3015f_20261207140255_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7c-9c58-46e0-82cd-006f0ad3015f_big_20261207140254.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-9c58-46e0-82cd-006f0ad3015f_big_20261207140255.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7c-9c58-46e0-82cd-006f0ad3015f_big_20261207140254_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-9c58-46e0-82cd-006f0ad3015f_big_20261207140255_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7c-9c58-46e0-82cd-006f0ad3015f_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-9c58-46e0-82cd-006f0ad3015f_small_20261207140255.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7c-9c58-46e0-82cd-006f0ad3015f_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-9c58-46e0-82cd-006f0ad3015f_small_20261207140255_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7c-9c58-46e0-82cd-006f0ad3015f_mobile_20261207140254.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-9c58-46e0-82cd-006f0ad3015f_mobile_20261207140255.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7c-9c58-46e0-82cd-006f0ad3015f_mobile_20261207140254_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-9c58-46e0-82cd-006f0ad3015f_mobile_20261207140255_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-9c58-46e0-82cd-006f0ad3015f_20261207140255.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae7c-9e94-4158-92cb-014b0ad302dc",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Tonno Al Naturale",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 2.69",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.2342,
+     "height": 0.22579999999999997,
+     "x": 0.0481,
+     "y": 0.33419999999999994
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "2.69"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "7",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Tonno",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.16519999999999999,
+     "y": 0.49226
+    }
+   },
+   "google_vision_text": "il gigante Tonno gigante Tonno 3400G TONNO AL NATURALE 3x56 g al kg € 16,01 €2.69 il gigante PREZZO SEMPRE",
+   "shared_category_id": "14691",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7c-9e94-4158-92cb-014b0ad302dc_20261207140254.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-9e94-4158-92cb-014b0ad302dc_20261207140254.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7c-9e94-4158-92cb-014b0ad302dc_20261207140254_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-9e94-4158-92cb-014b0ad302dc_20261207140254_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7c-9e94-4158-92cb-014b0ad302dc_big_20261207140254.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-9e94-4158-92cb-014b0ad302dc_big_20261207140254.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7c-9e94-4158-92cb-014b0ad302dc_big_20261207140254_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-9e94-4158-92cb-014b0ad302dc_big_20261207140254_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7c-9e94-4158-92cb-014b0ad302dc_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-9e94-4158-92cb-014b0ad302dc_small_20261207140254.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7c-9e94-4158-92cb-014b0ad302dc_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-9e94-4158-92cb-014b0ad302dc_small_20261207140254_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7c-9e94-4158-92cb-014b0ad302dc_mobile_20261207140254.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-9e94-4158-92cb-014b0ad302dc_mobile_20261207140254.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7c-9e94-4158-92cb-014b0ad302dc_mobile_20261207140254_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-9e94-4158-92cb-014b0ad302dc_mobile_20261207140255_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-9e94-4158-92cb-014b0ad302dc_20261207140254.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae7c-e10c-4498-bab5-00770ad30051",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Burro",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 2.29",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.2342,
+     "height": 0.24,
+     "x": 0.046,
+     "y": 0.565
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "2.29"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "5",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Burro",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.16310000000000002,
+     "y": 0.7329999999999999
+    }
+   },
+   "google_vision_text": "il gigante Burro 250ge BURRO il gigante 250 g al kg € 916 €2.29 PREZZO SEMPRE 100%",
+   "shared_category_id": "14508",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7c-e10c-4498-bab5-00770ad30051_20261207140254.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-e10c-4498-bab5-00770ad30051_20261207140254.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7c-e10c-4498-bab5-00770ad30051_20261207140254_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-e10c-4498-bab5-00770ad30051_20261207140255_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7c-e10c-4498-bab5-00770ad30051_big_20261207140254.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-e10c-4498-bab5-00770ad30051_big_20261207140254.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7c-e10c-4498-bab5-00770ad30051_big_20261207140254_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-e10c-4498-bab5-00770ad30051_big_20261207140255_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7c-e10c-4498-bab5-00770ad30051_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-e10c-4498-bab5-00770ad30051_small_20261207140255.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7c-e10c-4498-bab5-00770ad30051_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-e10c-4498-bab5-00770ad30051_small_20261207140255_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7c-e10c-4498-bab5-00770ad30051_mobile_20261207140254.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-e10c-4498-bab5-00770ad30051_mobile_20261207140255.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7c-e10c-4498-bab5-00770ad30051_mobile_20261207140254_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-e10c-4498-bab5-00770ad30051_mobile_20261207140255_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7c-e10c-4498-bab5-00770ad30051_20261207140254.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae7d-0d88-46e8-83b7-01780ad30163",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - 36 Fette Biscottate Classiche",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 0.99",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.23199999999999998,
+     "height": 0.2475,
+     "x": 0.0481,
+     "y": 0.0783
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "0.99"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "5",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Fette biscottate",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.1641,
+     "y": 0.25154999999999994
+    }
+   },
+   "google_vision_text": "il gigante Fette Biscottate CLASSICHE 36 FETTE BISCOTTATE CLASSICHE 320 g al kg € 3,09 €0.99 il gigante PREZZO SEMPRE",
+   "shared_category_id": "14792",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7d-0d88-46e8-83b7-01780ad30163_20261207140255.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7d-0d88-46e8-83b7-01780ad30163_20261207140256.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7d-0d88-46e8-83b7-01780ad30163_20261207140255_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7d-0d88-46e8-83b7-01780ad30163_20261207140256_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7d-0d88-46e8-83b7-01780ad30163_big_20261207140255.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7d-0d88-46e8-83b7-01780ad30163_big_20261207140256.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7d-0d88-46e8-83b7-01780ad30163_big_20261207140255_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7d-0d88-46e8-83b7-01780ad30163_big_20261207140256_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7d-0d88-46e8-83b7-01780ad30163_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7d-0d88-46e8-83b7-01780ad30163_small_20261207140256.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7d-0d88-46e8-83b7-01780ad30163_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7d-0d88-46e8-83b7-01780ad30163_small_20261207140256_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7d-0d88-46e8-83b7-01780ad30163_mobile_20261207140255.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7d-0d88-46e8-83b7-01780ad30163_mobile_20261207140256.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7d-0d88-46e8-83b7-01780ad30163_mobile_20261207140256_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7d-0d88-46e8-83b7-01780ad30163_mobile_20261207140256_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7d-0d88-46e8-83b7-01780ad30163_20261207140256.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae7d-0ee0-48d1-92db-4fec0ad30146",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Filetto Di Sgombro Al Naturale",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 1.69",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.23129999999999998,
+     "height": 0.2408,
+     "x": 0.0489,
+     "y": 0.5641999999999999
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "1.69"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "7",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Filetti di sgombro",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.16455000000000003,
+     "y": 0.73276
+    }
+   },
+   "google_vision_text": "il gigante FILETTI DI Sgombro AL NATURALE 125g909 FILETTO DI SGOMBRO AL NATURALE 90 g al kg € 18,78 €169 il gigante PREZZO SEMPRE",
+   "shared_category_id": "14906",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7d-0ee0-48d1-92db-4fec0ad30146_20261207140255.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7d-0ee0-48d1-92db-4fec0ad30146_20261207140255.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7d-0ee0-48d1-92db-4fec0ad30146_20261207140255_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7d-0ee0-48d1-92db-4fec0ad30146_20261207140255_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7d-0ee0-48d1-92db-4fec0ad30146_big_20261207140255.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7d-0ee0-48d1-92db-4fec0ad30146_big_20261207140255.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7d-0ee0-48d1-92db-4fec0ad30146_big_20261207140255_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7d-0ee0-48d1-92db-4fec0ad30146_big_20261207140255_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7d-0ee0-48d1-92db-4fec0ad30146_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7d-0ee0-48d1-92db-4fec0ad30146_small_20261207140255.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7d-0ee0-48d1-92db-4fec0ad30146_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7d-0ee0-48d1-92db-4fec0ad30146_small_20261207140256_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7d-0ee0-48d1-92db-4fec0ad30146_mobile_20261207140255.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7d-0ee0-48d1-92db-4fec0ad30146_mobile_20261207140255.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7d-0ee0-48d1-92db-4fec0ad30146_mobile_20261207140255_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7d-0ee0-48d1-92db-4fec0ad30146_mobile_20261207140256_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7d-0ee0-48d1-92db-4fec0ad30146_20261207140255.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae7e-1ef4-4751-8e51-01290ad30236",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Riso Arborio",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 2.29",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.2112,
+     "height": 0.24,
+     "x": 0.5013999999999998,
+     "y": 0.5625
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "2.29"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "5",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Riso",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.607,
+     "y": 0.7304999999999999
+    }
+   },
+   "google_vision_text": "il gigante RISO Arborio RISO ARBORIO 1000 g €2.29 il gigante ANCHE SU ALT PREZZO SEMPRE",
+   "shared_category_id": "14887",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7e-1ef4-4751-8e51-01290ad30236_20261207140256.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7e-1ef4-4751-8e51-01290ad30236_20261207140257.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7e-1ef4-4751-8e51-01290ad30236_20261207140256_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7e-1ef4-4751-8e51-01290ad30236_20261207140257_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7e-1ef4-4751-8e51-01290ad30236_big_20261207140256.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7e-1ef4-4751-8e51-01290ad30236_big_20261207140257.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7e-1ef4-4751-8e51-01290ad30236_big_20261207140256_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7e-1ef4-4751-8e51-01290ad30236_big_20261207140257_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7e-1ef4-4751-8e51-01290ad30236_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7e-1ef4-4751-8e51-01290ad30236_small_20261207140257.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7e-1ef4-4751-8e51-01290ad30236_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7e-1ef4-4751-8e51-01290ad30236_small_20261207140257_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7e-1ef4-4751-8e51-01290ad30236_mobile_20261207140256.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7e-1ef4-4751-8e51-01290ad30236_mobile_20261207140257.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7e-1ef4-4751-8e51-01290ad30236_mobile_20261207140256_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7e-1ef4-4751-8e51-01290ad30236_mobile_20261207140257_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7e-1ef4-4751-8e51-01290ad30236_20261207140257.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae7f-0ecc-4a1c-a4eb-00db0ad302bb",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Frollini Golosi Con Mela",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 1.69",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.2119,
+     "height": 0.23,
+     "x": 0.2845,
+     "y": 0.33
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "1.69"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "5",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Frollini",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.39044999999999996,
+     "y": 0.491
+    }
+   },
+   "google_vision_text": "FROLLINI GOLOSI CON MELA il gigante FROLLINI GOLOSI CON MELA il gigante 350 g al kg € 4,83 €169 PREZZO SEMPRE",
+   "shared_category_id": "14795",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7f-0ecc-4a1c-a4eb-00db0ad302bb_20261207140257.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7f-0ecc-4a1c-a4eb-00db0ad302bb_20261207140258.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7f-0ecc-4a1c-a4eb-00db0ad302bb_20261207140258_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7f-0ecc-4a1c-a4eb-00db0ad302bb_20261207140258_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7f-0ecc-4a1c-a4eb-00db0ad302bb_big_20261207140257.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7f-0ecc-4a1c-a4eb-00db0ad302bb_big_20261207140258.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7f-0ecc-4a1c-a4eb-00db0ad302bb_big_20261207140258_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7f-0ecc-4a1c-a4eb-00db0ad302bb_big_20261207140258_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7f-0ecc-4a1c-a4eb-00db0ad302bb_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7f-0ecc-4a1c-a4eb-00db0ad302bb_small_20261207140258.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7f-0ecc-4a1c-a4eb-00db0ad302bb_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7f-0ecc-4a1c-a4eb-00db0ad302bb_small_20261207140258_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7f-0ecc-4a1c-a4eb-00db0ad302bb_mobile_20261207140258.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7f-0ecc-4a1c-a4eb-00db0ad302bb_mobile_20261207140258.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7f-0ecc-4a1c-a4eb-00db0ad302bb_mobile_20261207140258_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7f-0ecc-4a1c-a4eb-00db0ad302bb_mobile_20261207140258_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7f-0ecc-4a1c-a4eb-00db0ad302bb_20261207140258.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae7f-e674-4eff-8183-018b0ad3025f",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Yogurt Alla Frutta Intero O Magro",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 2.99",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.23489999999999994,
+     "height": 0.24169999999999997,
+     "x": 0.7091,
+     "y": 0.565
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "2.99"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "7",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Yogurt magro",
+   "brand": "",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.8265499999999999,
+     "y": 0.7341899999999997
+    }
+   },
+   "google_vision_text": "FRUTTI DI BOSCO il gigante Yogurt Intero BANANA MIRTILLO 1000 1750 YOGURT ALLA FRUTTA intero o magro-assortito gigante 8x125 g €2.99 PREZZO SEMPRE FRAGOLA",
+   "shared_category_id": "14516",
+   "shared_brand_id": "",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7f-e674-4eff-8183-018b0ad3025f_20261207140257.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7f-e674-4eff-8183-018b0ad3025f_20261207140257.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7f-e674-4eff-8183-018b0ad3025f_20261207140257_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7f-e674-4eff-8183-018b0ad3025f_20261207140257_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7f-e674-4eff-8183-018b0ad3025f_big_20261207140257.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7f-e674-4eff-8183-018b0ad3025f_big_20261207140257.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7f-e674-4eff-8183-018b0ad3025f_big_20261207140257_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7f-e674-4eff-8183-018b0ad3025f_big_20261207140257_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7f-e674-4eff-8183-018b0ad3025f_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7f-e674-4eff-8183-018b0ad3025f_small_20261207140257.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7f-e674-4eff-8183-018b0ad3025f_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7f-e674-4eff-8183-018b0ad3025f_small_20261207140257_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7f-e674-4eff-8183-018b0ad3025f_mobile_20261207140257.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7f-e674-4eff-8183-018b0ad3025f_mobile_20261207140257.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae7f-e674-4eff-8183-018b0ad3025f_mobile_20261207140257_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7f-e674-4eff-8183-018b0ad3025f_mobile_20261207140258_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae7f-e674-4eff-8183-018b0ad3025f_20261207140257.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae80-7d4c-4505-8d48-00590ad30236",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Cuori Di Filetti Di Nasello",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 4.49",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.2033,
+     "height": 0.2383,
+     "x": 0.5022,
+     "y": 0.5641999999999999
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "4.49"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "7",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Nasello",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.6038499999999999,
+     "y": 0.7310099999999998
+    }
+   },
+   "google_vision_text": "gigante CUORI DI FILETTI di Nacelle Sudafricano CUORI DI FILETTO DI NASELLO 300 g al kg € 14,97 €4.49 il gigante ANCHE SU ALTRE 1000 PREZZO SEMPRE 300g PRODOTTO",
+   "shared_category_id": "15520",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae80-7d4c-4505-8d48-00590ad30236_20261207140258.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae80-7d4c-4505-8d48-00590ad30236_20261207140258.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae80-7d4c-4505-8d48-00590ad30236_20261207140258_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae80-7d4c-4505-8d48-00590ad30236_20261207140258_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae80-7d4c-4505-8d48-00590ad30236_big_20261207140258.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae80-7d4c-4505-8d48-00590ad30236_big_20261207140258.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae80-7d4c-4505-8d48-00590ad30236_big_20261207140258_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae80-7d4c-4505-8d48-00590ad30236_big_20261207140258_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae80-7d4c-4505-8d48-00590ad30236_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae80-7d4c-4505-8d48-00590ad30236_small_20261207140259.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae80-7d4c-4505-8d48-00590ad30236_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae80-7d4c-4505-8d48-00590ad30236_small_20261207140259_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae80-7d4c-4505-8d48-00590ad30236_mobile_20261207140258.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae80-7d4c-4505-8d48-00590ad30236_mobile_20261207140258.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae80-7d4c-4505-8d48-00590ad30236_mobile_20261207140258_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae80-7d4c-4505-8d48-00590ad30236_mobile_20261207140259_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae80-7d4c-4505-8d48-00590ad30236_20261207140258.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae81-6498-46ed-9aa3-010d0ad30146",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Cracker Salati",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 1.29",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.222,
+     "height": 0.2292,
+     "x": 0.7184,
+     "y": 0.33
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "1.29"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "7",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Crackers",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.8294000000000001,
+     "y": 0.49044000000000004
+    }
+   },
+   "google_vision_text": "il gigante CRACKER Salati 560 g CRACKER SALATI al kg €2,30 €1.29 I il gigante PREZZO SEMPRE",
+   "shared_category_id": "14479",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae81-6498-46ed-9aa3-010d0ad30146_20261207140258.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae81-6498-46ed-9aa3-010d0ad30146_20261207140259.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae81-6498-46ed-9aa3-010d0ad30146_20261207140259_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae81-6498-46ed-9aa3-010d0ad30146_20261207140300_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae81-6498-46ed-9aa3-010d0ad30146_big_20261207140258.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae81-6498-46ed-9aa3-010d0ad30146_big_20261207140259.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae81-6498-46ed-9aa3-010d0ad30146_big_20261207140259_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae81-6498-46ed-9aa3-010d0ad30146_big_20261207140259_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae81-6498-46ed-9aa3-010d0ad30146_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae81-6498-46ed-9aa3-010d0ad30146_small_20261207140259.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae81-6498-46ed-9aa3-010d0ad30146_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae81-6498-46ed-9aa3-010d0ad30146_small_20261207140259_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae81-6498-46ed-9aa3-010d0ad30146_mobile_20261207140259.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae81-6498-46ed-9aa3-010d0ad30146_mobile_20261207140259.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae81-6498-46ed-9aa3-010d0ad30146_mobile_20261207140259_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae81-6498-46ed-9aa3-010d0ad30146_mobile_20261207140300_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae81-6498-46ed-9aa3-010d0ad30146_20261207140259.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae82-f608-4ed3-a10c-00ce0ad3005c",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Patatine Classiche",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 1.19",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.2112,
+     "height": 0.2292,
+     "x": 0.2852,
+     "y": 0.33
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "1.19"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "7",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Patatine fritte",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.39080000000000004,
+     "y": 0.49044000000000004
+    }
+   },
+   "google_vision_text": "PATATINE CLASSICHE gigante Patatine CLASSICHE il gigante 200 g al kg €5,95 €1.19 PREZZO SEMPRE",
+   "shared_category_id": "14487",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae82-f608-4ed3-a10c-00ce0ad3005c_20261207140300.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae82-f608-4ed3-a10c-00ce0ad3005c_20261207140300.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae82-f608-4ed3-a10c-00ce0ad3005c_20261207140300_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae82-f608-4ed3-a10c-00ce0ad3005c_20261207140300_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae82-f608-4ed3-a10c-00ce0ad3005c_big_20261207140300.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae82-f608-4ed3-a10c-00ce0ad3005c_big_20261207140300.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae82-f608-4ed3-a10c-00ce0ad3005c_big_20261207140300_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae82-f608-4ed3-a10c-00ce0ad3005c_big_20261207140300_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae82-f608-4ed3-a10c-00ce0ad3005c_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae82-f608-4ed3-a10c-00ce0ad3005c_small_20261207140300.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae82-f608-4ed3-a10c-00ce0ad3005c_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae82-f608-4ed3-a10c-00ce0ad3005c_small_20261207140300_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae82-f608-4ed3-a10c-00ce0ad3005c_mobile_20261207140300.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae82-f608-4ed3-a10c-00ce0ad3005c_mobile_20261207140300.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae82-f608-4ed3-a10c-00ce0ad3005c_mobile_20261207140300_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae82-f608-4ed3-a10c-00ce0ad3005c_mobile_20261207140300_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae82-f608-4ed3-a10c-00ce0ad3005c_20261207140300.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae83-140c-4d82-b8ad-01050ad30163",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Succo Di Frutta",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 1.55",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.2112,
+     "height": 0.2292,
+     "x": 0.5022,
+     "y": 0.33
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "1.55"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "7",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Succhi di frutta",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.6078000000000002,
+     "y": 0.49044000000000004
+    }
+   },
+   "google_vision_text": "SUCCO DI FRUTTA gusti assortiti 100 cl €155 gigant ACE il gigante PREZZO SEMPRE",
+   "shared_category_id": "15039",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae83-140c-4d82-b8ad-01050ad30163_20261207140301.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae83-140c-4d82-b8ad-01050ad30163_20261207140302.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae83-140c-4d82-b8ad-01050ad30163_20261207140301_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae83-140c-4d82-b8ad-01050ad30163_20261207140302_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae83-140c-4d82-b8ad-01050ad30163_big_20261207140301.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae83-140c-4d82-b8ad-01050ad30163_big_20261207140301.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae83-140c-4d82-b8ad-01050ad30163_big_20261207140301_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae83-140c-4d82-b8ad-01050ad30163_big_20261207140302_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae83-140c-4d82-b8ad-01050ad30163_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae83-140c-4d82-b8ad-01050ad30163_small_20261207140302.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae83-140c-4d82-b8ad-01050ad30163_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae83-140c-4d82-b8ad-01050ad30163_small_20261207140302_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae83-140c-4d82-b8ad-01050ad30163_mobile_20261207140301.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae83-140c-4d82-b8ad-01050ad30163_mobile_20261207140302.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae83-140c-4d82-b8ad-01050ad30163_mobile_20261207140301_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae83-140c-4d82-b8ad-01050ad30163_mobile_20261207140302_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae83-140c-4d82-b8ad-01050ad30163_20261207140302.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae84-5c50-4443-ae28-01060ad302eb",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Pasta Di Semola Di Grano Duro",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 0.65",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.2119,
+     "height": 0.24670000000000003,
+     "x": 0.5013999999999998,
+     "y": 0.07920000000000002
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "0.65"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "7",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Pasta di semola",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.60735,
+     "y": 0.2518899999999999
+    }
+   },
+   "google_vision_text": "PASTA DI SEMOLA DI GRANO DURO formati assortiti il gigante Penne Rigate 132 il gigante 500 g al kg €1,30 Ne €0.65 PREZZO SEMPRE",
+   "shared_category_id": "14883",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae84-5c50-4443-ae28-01060ad302eb_20261207140302.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae84-5c50-4443-ae28-01060ad302eb_20261207140303.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae84-5c50-4443-ae28-01060ad302eb_20261207140302_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae84-5c50-4443-ae28-01060ad302eb_20261207140303_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae84-5c50-4443-ae28-01060ad302eb_big_20261207140302.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae84-5c50-4443-ae28-01060ad302eb_big_20261207140303.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae84-5c50-4443-ae28-01060ad302eb_big_20261207140303_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae84-5c50-4443-ae28-01060ad302eb_big_20261207140303_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae84-5c50-4443-ae28-01060ad302eb_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae84-5c50-4443-ae28-01060ad302eb_small_20261207140303.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae84-5c50-4443-ae28-01060ad302eb_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae84-5c50-4443-ae28-01060ad302eb_small_20261207140303_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae84-5c50-4443-ae28-01060ad302eb_mobile_20261207140302.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae84-5c50-4443-ae28-01060ad302eb_mobile_20261207140303.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae84-5c50-4443-ae28-01060ad302eb_mobile_20261207140302_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae84-5c50-4443-ae28-01060ad302eb_mobile_20261207140303_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae84-5c50-4443-ae28-01060ad302eb_20261207140303.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ },
+ {
+  "id": "6b16ae85-48dc-40e3-ac9b-00d10ad30124",
+  "flyer_id": "1769737",
+  "type": "crop",
+  "parent_id": null,
+  "title": "Il Gigante - Piatti Pronti",
+  "description": "",
+  "settings": {
+   "layout": {
+    "header_title": "",
+    "buttons": [],
+    "mobile_buttons": []
+   },
+   "asset_config": "default",
+   "custom_url": "",
+   "video_upload_url": "",
+   "moreInfo": "1",
+   "sale": "",
+   "price_prefix": "",
+   "price": "€ 3.59",
+   "price_suffix": "",
+   "crop": {
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.2141,
+     "height": 0.2433,
+     "x": 0.2838,
+     "y": 0.5617
+    }
+   },
+   "price_extended": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": "3.59"
+   },
+   "starting_price": {
+    "currency_symbol": "€",
+    "currency_code": "EUR",
+    "digits": ""
+   },
+   "flyer_page": "7",
+   "customer_product_id": null,
+   "variant_label": "",
+   "external_url": null,
+   "shared_category": "Cibi pronti",
+   "brand": "Il Gigante",
+   "pin": {
+    "size": "small",
+    "url": "it-it-media.shopfully.cloud/warez/pins/plus-white.png",
+    "shape": {
+     "rotation": 0,
+     "type": "rectangle",
+     "width": 0.0345812791245921,
+     "height": 0.0401142829161354,
+     "x": 0.39085000000000003,
+     "y": 0.7320099999999999
+    }
+   },
+   "google_vision_text": "gigante PENNETTE il gigante TONNARELLI 147 PIATTI PRONTI tonnarelli/tagliolini/ pennette/tortellini €3.59 il gigante PREZZO SEMPRE PRODOTTO",
+   "shared_category_id": "14641",
+   "shared_brand_id": "13744",
+   "gibCover": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae85-48dc-40e3-ac9b-00d10ad30124_20261207140303.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae85-48dc-40e3-ac9b-00d10ad30124_20261207140304.png"
+    ],
+    "default_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae85-48dc-40e3-ac9b-00d10ad30124_20261207140303_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae85-48dc-40e3-ac9b-00d10ad30124_20261207140304_webp.webp"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae85-48dc-40e3-ac9b-00d10ad30124_big_20261207140303.jpg",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae85-48dc-40e3-ac9b-00d10ad30124_big_20261207140304.png"
+    ],
+    "big_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae85-48dc-40e3-ac9b-00d10ad30124_big_20261207140303_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae85-48dc-40e3-ac9b-00d10ad30124_big_20261207140304_webp.webp"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae85-48dc-40e3-ac9b-00d10ad30124_small.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae85-48dc-40e3-ac9b-00d10ad30124_small_20261207140304.png"
+    ],
+    "small_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae85-48dc-40e3-ac9b-00d10ad30124_small_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae85-48dc-40e3-ac9b-00d10ad30124_small_20261207140304_webp.webp"
+    ],
+    "mobile": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae85-48dc-40e3-ac9b-00d10ad30124_mobile_20261207140303.png",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae85-48dc-40e3-ac9b-00d10ad30124_mobile_20261207140304.png"
+    ],
+    "mobile_webp": [
+     "https://it-it-media.shopfully.cloud/images/flyergibs/crop_6b16ae85-48dc-40e3-ac9b-00d10ad30124_mobile_20261207140303_webp.webp",
+     "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae85-48dc-40e3-ac9b-00d10ad30124_mobile_20261207140304_webp.webp"
+    ]
+   },
+   "retailer_logo_images": {
+    "default": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante.png"
+    ],
+    "big": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_big.png"
+    ],
+    "small": [
+     "https://it-it-media.shopfully.cloud/images/catene/logo_crop_il-gigante_small.png"
+    ]
+   },
+   "retailer": "61",
+   "image_url": "https://it-it-media.shopfully.cloud/images/flyergibs/gibCover_6b16ae85-48dc-40e3-ac9b-00d10ad30124_20261207140304.png",
+   "extended": {
+    "final_price": null,
+    "initial_price": null,
+    "final_price_second_unit": null,
+    "measurement_unit": null,
+    "promo_type": "no_promo",
+    "discount_perc": null,
+    "buy": null,
+    "get": null,
+    "discount_buying_multiple": null,
+    "comment": null,
+    "pieces_available": null,
+    "number_of_installments": null,
+    "installment_amount": null,
+    "extra_field_1": null,
+    "extra_field_2": null,
+    "with_creativity": null,
+    "template_value": null
+   }
+  },
+  "children_count": "0"
+ }
+]
